@@ -1,5 +1,8 @@
 # CoreMeter
 
+<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/3f8bb755-9934-48c7-b972-8bb936ee1465" />
+
+
 Native Apple Silicon hardware telemetry utility built as a pure C99 engine (`CTelemetry`) paired with a thin SwiftUI/AppKit interface (`CoreMeterApp`). Runs unprivileged (no `sudo`, no `powermetrics`/`top`/`iostat` subprocesses) with zero third-party dependencies.
 
 Targets macOS 14.0+ (`arm64`), Swift 6 / Command Line Tools only.
@@ -13,6 +16,11 @@ Targets macOS 14.0+ (`arm64`), Swift 6 / Command Line Tools only.
 - **Menu Bar item (`NSStatusItem`):** switchable between `Icon`, compact 2-metric `Ticker`, and `Off`, with `autosaveName = "com.local.CoreMeter.statusItem"` for persistent placement.
 - **Floating HUD (`NSPanel`):** non-activating draggable panel toggled with `⌃⌥M`, `UserDefaults` screen-clamped position persistence, double-click to focus Dashboard, and right-click / Control-click shared context menu.
 - **Zero-overhead idle:** polling stops (`0 Hz`) when Dashboard, Floating HUD, and Menu Bar Ticker are hidden or off, and resets baselines cleanly across system sleep/wake.
+
+<img width="1069" height="1087" alt="Screenshot 2026-12-25 at 13 35 36" src="https://github.com/user-attachments/assets/a569fb51-f3b4-42e5-b66c-36e14d2cd6ce" />
+<img width="1069" height="1087" alt="Screenshot 2026-12-25 at 13 35 25" src="https://github.com/user-attachments/assets/d43c4538-cf97-4a12-93a7-28ea7ab3281b" />
+<img width="314" height="167" alt="Screenshot 2026-12-25 at 13 35 06" src="https://github.com/user-attachments/assets/74b58d64-c2e0-488a-bc9e-877c7a994489" />
+
 
 ## Architecture
 
