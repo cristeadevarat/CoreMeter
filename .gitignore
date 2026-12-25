@@ -1,0 +1,12 @@
+.build/
+*.app/
+*.dSYM/
+.DS_Store
+.vscode/
+*.ips
+*.iconset/
+*.sample.txt
+*.p12
+*.pem
+*.cer
+*.key
